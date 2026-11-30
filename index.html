@@ -49,7 +49,9 @@ button,input,select{font:inherit;font-size:16px}
 .pill{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;font-size:15px;cursor:pointer;white-space:nowrap}
 .pill:hover,.pill[aria-pressed=true]{border-color:var(--deep);background:var(--pale)}
 .free{font-size:14px;color:var(--mut);margin-top:12px}
-.art{aspect-ratio:1/0.85;width:100%}
+.photo{position:relative;margin:0;border-radius:24px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 24px 48px -28px rgba(11,74,58,.55);background:var(--pale)}
+.photo img{display:block;width:100%;height:100%;object-fit:cover}
+.photo figcaption{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;padding:3px 9px;border-radius:999px}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .stat b{display:block;font:700 clamp(32px,4vw,48px)/1 "Familjen Grotesk";color:var(--grn)}
 .stat span{color:var(--mut);font-size:15px}
@@ -97,7 +99,7 @@ input[type=search],select{width:100%;min-height:46px;padding:8px 14px;border-rad
 footer{border-top:1px solid var(--line)}footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:24px}
 footer h4{margin:0 0 8px;font-size:15px}footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}footer a{color:var(--mut);text-decoration:none}
 [hidden]{display:none!important}
-@media(max-width:900px){.hero .wrap,.wiz,.cta .wrap{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:repeat(2,minmax(0,1fr))}.art{max-width:440px;margin:auto}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters input{grid-column:1/-1}}
+@media(max-width:900px){.hero .wrap,.wiz,.cta .wrap{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:repeat(2,minmax(0,1fr))}.photo{max-width:560px;width:100%;margin:auto}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters input{grid-column:1/-1}}
 @media(max-width:600px){.links{display:none}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.how,.filters{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr)}.top .btn.ghost{display:none}}
 @media(prefers-reduced-motion:no-preference){.layer{animation:fl 6s ease-in-out infinite}.layer.l2{animation-delay:-2s}.layer.l3{animation-delay:-4s}@keyframes fl{50%{transform:translateY(-6px)}}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -119,20 +121,10 @@ footer h4{margin:0 0 8px;font-size:15px}footer ul{list-style:none;margin:0;paddi
     <div class="row" style="margin:0"><a class="btn acc" href="#buscar">Encontrar casos para mi ciudad</a><a class="btn ghost" href="#catalogo">Ver todos los casos</a></div>
     <div class="free">Cada caso incluye su fuente para que verifiques los datos</div>
   </div>
-  <svg class="art" viewBox="0 0 480 400" role="img" aria-label="Tres capas apiladas: vegetación, agua y ciudad">
-    <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3bb58a"/><stop offset="1" stop-color="#1f8a68"/></linearGradient>
-      <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5bb8e6"/><stop offset="1" stop-color="#2f86c2"/></linearGradient>
-      <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16614d"/><stop offset="1" stop-color="#0b4a3a"/></linearGradient></defs>
-    <ellipse cx="200" cy="372" rx="160" ry="16" fill="#0b4a3a" opacity=".12"/>
-    <g class="layer l3"><path d="M40 270 200 200l160 70-160 70z" fill="url(#g3)"/><path d="M40 270l160 70 160-70v10l-160 70-160-70z" fill="#083a2d"/>
-      <g fill="#7fd3b0" opacity=".85"><rect x="120" y="246" width="18" height="30" rx="2"/><rect x="146" y="236" width="18" height="44" rx="2"/><rect x="230" y="250" width="18" height="34" rx="2"/><rect x="256" y="240" width="18" height="48" rx="2"/></g></g>
-    <g class="layer l2"><path d="M40 190 200 120l160 70-160 70z" fill="url(#g2)"/><path d="M40 190l160 70 160-70v10l-160 70-160-70z" fill="#22699c"/>
-      <path d="M80 192c40-18 70 8 110-6s70-24 110-2" fill="none" stroke="#fff" stroke-width="3" opacity=".7"/><path d="M110 210c30-10 60 6 90 0s60-18 90-4" fill="none" stroke="#fff" stroke-width="2" opacity=".45"/></g>
-    <g class="layer l1"><path d="M40 110 200 40l160 70-160 70z" fill="url(#g1)"/><path d="M40 110l160 70 160-70v10l-160 70-160-70z" fill="#16704f"/>
-      <g fill="#0b4a3a"><circle cx="150" cy="100" r="13"/><circle cx="200" cy="80" r="15"/><circle cx="250" cy="105" r="13"/><circle cx="200" cy="125" r="12"/></g>
-      <g fill="#7fd3b0"><circle cx="146" cy="96" r="6"/><circle cx="196" cy="75" r="7"/><circle cx="246" cy="101" r="6"/></g></g>
-    <g font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="currentColor"><text x="372" y="112">Vegetación</text><text x="372" y="192">Agua</text><text x="372" y="272">Ciudad</text></g>
-  </svg>
+<figure class="photo">
+    <img id="fotoPortada" src="sbn1.jpg" alt="Vista aérea de un parque con humedales y lagunas entre edificios de una ciudad">
+    <figcaption id="fotoCredito" hidden></figcaption>
+  </figure>
 </div></section>
 
 <section class="band alt"><div class="wrap">
@@ -182,7 +174,9 @@ const CONFIG={
   marca:'SbN al Rescate', /* nombre que aparece en la web */
    fotoPortada:'sbn1.jpg'
   hojaCSV:'https://docs.google.com/spreadsheets/d/e/2PACX-1vSbFHXsI6-3Rxoi_J2Cyf98tDHky0ib-TVfQDICqGiXWT43Ki0pwgWOuZjDEQOO_mzVyI5IJK1GBoHu/pub?gid=1557600216&single=true&output=csv',             /* enlace CSV de tu Google Sheet publicada (Archivo > Compartir > Publicar en la web > CSV) */
-  formulario:'',          /* enlace a tu Google Form de sugerencias */
+   fotoPortada:'sbn1.jpg',  /* nombre de la foto de portada */
+  fotoCredito:'',          /* autor o fuente de la foto, p. ej. 'Foto: Juan Pérez / Unsplash' */
+   formulario:'',          /* enlace a tu Google Form de sugerencias */
   correo:''               /* correo de contacto (opcional) */
 };
 /* =================================================== */
@@ -198,6 +192,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const safeUrl=u=>/^https:\/\//i.test(String(u||''))?esc(u):'#';
 let F=[],ans={},cur=0,chip='';
 document.querySelectorAll('.marca').forEach(e=>e.textContent=CONFIG.marca);
+   if(CONFIG.fotoPortada)$('fotoPortada').src=CONFIG.fotoPortada;
+if(CONFIG.fotoCredito){$('fotoCredito').textContent=CONFIG.fotoCredito;$('fotoCredito').hidden=false}
 
 /* lectura del catálogo (CSV) */
 function parseCSV(t){const rows=[];let row=[],f='',q=false;t=t.replace(/^﻿/,'');
