@@ -2,24 +2,23 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="google-site-verification" content="0J6Z2aXQgWULIQMlXZMJYQKY10nidHahIJFbafqXzAg" />
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Clave Ambiental · Fuentes de datos ambientales de Perú y Latinoamérica</title>
-<meta name="description" content="Encuentra fuentes de datos ambientales abiertas y oficiales para tu proyecto: clima, agua, suelo, biodiversidad, calidad del aire, residuos y ciudades en Perú, Latinoamérica y el mundo.">
-<meta name="keywords" content="fuentes de datos ambientales, datos ambientales Perú, información ambiental, imágenes satelitales gratis, datos SIG Perú, SENAMHI, MINAM, teledetección">
-<meta property="og:type" content="website"><meta property="og:title" content="Clave Ambiental · Fuentes de datos ambientales">
-<meta property="og:description" content="Responde cinco preguntas y encuentra las fuentes de datos ambientales adecuadas para tu proyecto.">
+<title>SbN al Rescate · Casos de soluciones basadas en la naturaleza en ciudades</title>
+<meta name="description" content="Casos de éxito de soluciones basadas en la naturaleza (SbN) en ciudades grandes y medianas, organizados por los problemas que mitigaron y los servicios ecosistémicos que brindan: inundaciones, calor urbano, escasez de agua, biodiversidad y más.">
+<meta name="keywords" content="soluciones basadas en la naturaleza, SbN, casos de éxito, infraestructura verde, servicios ecosistémicos, ciudades, Latinoamérica, Perú, inundaciones, isla de calor">
+<meta property="og:type" content="website"><meta property="og:title" content="SbN al Rescate · Casos de SbN en ciudades">
+<meta property="og:description" content="Encuentra casos reales de soluciones basadas en la naturaleza según el problema de tu ciudad y el servicio ecosistémico que necesitas.">
 <meta name="robots" content="index,follow">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Clave Ambiental","inLanguage":"es","description":"Catálogo curado de fuentes de información ambiental abiertas y oficiales para Perú, Latinoamérica y el mundo."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"SbN al Rescate","inLanguage":"es","description":"Catálogo de casos de éxito de soluciones basadas en la naturaleza en ciudades, por problema mitigado y servicio ecosistémico."}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: plataforma comunitaria, enérgica y cercana; frases cortas.
-   IDEA: capas de un SIG apiladas: cada fuente es una capa de información sobre el territorio.
-   PICTURE: ilustración de tres capas (satélite, estaciones, mapa) en el hero; luego el buscador guiado.
-   COLOUR and TYPE: blanco; verde bosque #0b4a3a dominante; aguamarina #d6efe5; acento naranja #ff6a2b. Familjen Grotesk + Inter.
-   LAYOUT: cabecera fija, hero con píldoras de temas y cifras, secciones numeradas, tarjetas de fuentes, pie de página. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08130f);--alt:light-dark(#f2f8f5,#0c1a15);--ink:light-dark(#10201a,#e6f2ec);--mut:light-dark(#4c6259,#9db5aa);--deep:#0b4a3a;--pale:light-dark(#d6efe5,#123a2e);--card:light-dark(#ffffff,#0f1f19);--line:light-dark(#d3e6dd,#24443a);--acc:#ff6a2b;--accink:light-dark(#b8400f,#ff9a6b)}
+/* VOICE: divulgativa y optimista; cada caso es una prueba de que la naturaleza funciona en la ciudad.
+   IDEA: capas de un territorio (vegetación, agua, ciudad) que trabajan juntas.
+   PICTURE: ilustración de tres capas en el hero; luego la búsqueda guiada.
+   COLOUR and TYPE: blanco; verde bosque #0b4a3a; aguamarina #d6efe5; acento naranja #ff6a2b. Familjen Grotesk + Inter.
+   LAYOUT: cabecera fija, hero, cifras, búsqueda guiada, catálogo, cómo funciona, sugerir, pie. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08130f);--alt:light-dark(#f2f8f5,#0c1a15);--ink:light-dark(#10201a,#e6f2ec);--mut:light-dark(#4c6259,#9db5aa);--deep:#0b4a3a;--pale:light-dark(#d6efe5,#123a2e);--card:light-dark(#ffffff,#0f1f19);--line:light-dark(#d3e6dd,#24443a);--acc:#ff6a2b;--accink:light-dark(#b8400f,#ff9a6b);--grn:light-dark(#0b4a3a,#7fd3b0)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -29,9 +28,8 @@ a{color:inherit}
 .band{padding-block:clamp(44px,6vw,88px)}
 .alt{background:var(--alt)}
 html{scroll-padding-top:76px;scroll-behavior:smooth}
-button,input,select,textarea{font:inherit;font-size:16px}
+button,input,select{font:inherit;font-size:16px}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-/* cabecera */
 .top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:8px;font:700 20px "Familjen Grotesk";text-decoration:none}
@@ -40,10 +38,9 @@ button,input,select,textarea{font:inherit;font-size:16px}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
 .btn.acc{background:var(--acc);border-color:var(--acc)}
 .btn.sm{min-height:40px;padding:0 14px;font-size:15px}
-/* hero */
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .lbl{font-size:14px;font-weight:600;color:var(--accink);margin-bottom:14px}
-.hero h1{font-size:clamp(36px,5.4vw,56px);font-weight:700}
+.hero h1{font-size:clamp(34px,5vw,54px);font-weight:700}
 .hero h1 em{font-style:normal;color:var(--deep);background:linear-gradient(transparent 62%,var(--pale) 62%)}
 :root:not([data-theme=light]) .hero h1 em{color:inherit}
 .hero p.sub{font-size:18px;color:var(--mut);max-width:54ch;margin:18px 0 22px}
@@ -51,98 +48,89 @@ button,input,select,textarea{font:inherit;font-size:16px}
 .pill{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;font-size:15px;cursor:pointer;white-space:nowrap}
 .pill:hover,.pill[aria-pressed=true]{border-color:var(--deep);background:var(--pale)}
 .free{font-size:14px;color:var(--mut);margin-top:12px}
-.art{aspect-ratio:1/0.9;width:100%}
-/* cifras */
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:8px}
-.stat b{display:block;font:700 clamp(32px,4vw,48px)/1 "Familjen Grotesk";color:var(--deep)}
-:root:not([data-theme=light]) .stat b{color:#7fd3b0}
+.art{aspect-ratio:1/0.85;width:100%}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.stat b{display:block;font:700 clamp(32px,4vw,48px)/1 "Familjen Grotesk";color:var(--grn)}
 .stat span{color:var(--mut);font-size:15px}
-/* secciones */
 .sh{display:flex;flex-wrap:wrap;align-items:end;gap:12px 24px;margin-bottom:28px}
 .sh h2{font-size:clamp(30px,3.6vw,44px);flex:1 1 420px}
 .sh p{margin:0;color:var(--mut);max-width:48ch}
-/* buscador guiado */
 .wiz{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;align-items:start}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,2.6vw,32px);box-shadow:0 1px 0 var(--line)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,2.6vw,32px)}
 .bar{height:6px;border-radius:9px;background:var(--pale);margin-bottom:18px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc);transition:width .3s}
 .q{font-size:clamp(22px,2.6vw,30px);margin:6px 0 18px}
 .opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:10px}
-.opt{text-align:left;min-height:56px;padding:12px 16px;border-radius:14px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
-.opt:hover{border-color:var(--deep);background:var(--pale)}.opt[aria-pressed=true]{border-color:var(--acc);background:var(--pale)}
+.opt{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;min-height:56px;padding:12px 16px;border-radius:14px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.opt small{color:var(--mut);font-size:13px;white-space:nowrap}
+.opt:hover:not(:disabled){border-color:var(--deep);background:var(--pale)}.opt[aria-pressed=true]{border-color:var(--acc);background:var(--pale)}
+.opt:disabled{opacity:.45;cursor:not-allowed}
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
 .key ol{list-style:none;margin:12px 0 0;padding:0}
 .key li{display:flex;gap:10px;justify-content:space-between;padding:10px 0;border-bottom:1px dashed var(--line);font-size:15px}
 .key li span:first-child{color:var(--mut)}.key li span:last-child{font-weight:600;text-align:right}
-/* tarjetas */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
-.src{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;transition:transform .15s,box-shadow .15s}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:16px}
+.src{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;transition:transform .15s,box-shadow .15s}
 .src:hover{transform:translateY(-2px);box-shadow:0 10px 24px -14px rgba(11,74,58,.45)}
-.badges{display:flex;flex-wrap:wrap;gap:6px}
+.badges,.tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .b{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--pale);white-space:nowrap}
-.b.ok{background:var(--deep);color:#fff}.b.fit{background:var(--acc);color:#fff}.b.line{background:transparent;border:1px solid var(--line);font-weight:500}.b.w{background:transparent;border:1px solid var(--acc);color:var(--accink)}
-.src h3{font-size:20px}.src .inst{color:var(--mut);font-size:14px}.src p{margin:0;flex:1}
-.src .foot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--mut);flex-wrap:wrap}
-.src .foot a{font-weight:600;color:var(--accink);text-decoration:none;white-space:nowrap}
-.filters{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:10px;margin-bottom:12px}
+.b.fit{background:var(--acc);color:#fff}.b.line{background:transparent;border:1px solid var(--line);font-weight:500}
+.b.p{background:transparent;border:1px solid var(--acc);color:var(--accink);font-weight:500}
+.b.s{background:var(--pale);color:var(--grn);font-weight:500}
+.tags .t{font-size:13px;color:var(--mut);margin-right:2px}
+.src h3{font-size:21px}.src .inst{color:var(--mut);font-size:14px;margin-top:-4px}.src p{margin:0}
+.resbox{background:var(--pale);border-radius:12px;padding:10px 14px;font-size:15px}
+.resbox b{display:block;font-size:13px;color:var(--grn);margin-bottom:2px}
+.src .foot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:12px;margin-top:auto;border-top:1px solid var(--line);font-size:14px;color:var(--mut);flex-wrap:wrap}
+.src .foot a{font-weight:600;color:var(--accink);text-decoration:none}
+.filters{display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr));gap:10px;margin-bottom:12px}
 .scroll{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:18px}.scroll .pill{flex:none}
-input[type=search],input[type=text],input[type=url],select,textarea{width:100%;min-height:46px;padding:8px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
-textarea{min-height:90px;resize:vertical}
+input[type=search],select{width:100%;min-height:46px;padding:8px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
 .note{color:var(--mut);font-size:14px}
-/* cómo funciona */
 .how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .how div{padding:22px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
-.how b{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--pale);color:var(--deep);font:700 18px "Familjen Grotesk";margin-bottom:12px}
-:root:not([data-theme=light]) .how b{color:#7fd3b0}
+.how b{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--pale);color:var(--grn);font:700 18px "Familjen Grotesk";margin-bottom:12px}
 .how h3{font-size:19px;margin-bottom:6px}.how p{margin:0;color:var(--mut);font-size:15px}
-/* sugerir + cta */
 .cta{background:var(--deep);color:#eaf7f1}
-.cta .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
 .cta h2{font-size:clamp(30px,3.6vw,44px)}.cta p{color:#bfe0d2}
-.form{display:grid;gap:12px}.form label{display:grid;gap:4px;font-weight:600;font-size:14px}
-.cta input,.cta textarea{background:#0f5a47;border-color:#2f7d63;color:#fff}.cta input::placeholder,.cta textarea::placeholder{color:#a5cdbd}
-/* admin */
-.af{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}.af .full{grid-column:1/-1}.af label{display:grid;gap:4px;font-weight:600;font-size:14px}
-fieldset{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0}legend{font-weight:600;font-size:14px;padding:0 4px}
-.checks{display:flex;flex-wrap:wrap;gap:6px 14px}.checks label{display:flex;gap:6px;align-items:center;font-weight:400;font-size:15px;min-height:32px}
-.alist{display:grid;gap:10px}.alist .src{flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:14px 18px}
 footer{border-top:1px solid var(--line)}footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:24px}
 footer h4{margin:0 0 8px;font-size:15px}footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}footer a{color:var(--mut);text-decoration:none}
 [hidden]{display:none!important}
-@media(max-width:900px){.hero .wrap,.wiz,.cta .wrap{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:repeat(2,minmax(0,1fr))}.art{max-width:440px;margin:auto}}
-@media(max-width:600px){.links{display:none}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.how,.af,.filters{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr)}.top .btn.ghost{display:none}}
+@media(max-width:900px){.hero .wrap,.wiz,.cta .wrap{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:repeat(2,minmax(0,1fr))}.art{max-width:440px;margin:auto}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters input{grid-column:1/-1}}
+@media(max-width:600px){.links{display:none}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.how,.filters{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr)}.top .btn.ghost{display:none}}
 @media(prefers-reduced-motion:no-preference){.layer{animation:fl 6s ease-in-out infinite}.layer.l2{animation-delay:-2s}.layer.l3{animation-delay:-4s}@keyframes fl{50%{transform:translateY(-6px)}}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="logo" href="#inicio"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 9 13 4l10 5-10 5z" fill="#0b4a3a"/><path d="M3 13.5 13 18.5l10-5" fill="none" stroke="#2f9a74" stroke-width="2.2"/><path d="M3 18 13 23l10-5" fill="none" stroke="#ff6a2b" stroke-width="2.2"/></svg>Clave Ambiental</a>
-  <nav class="links"><a href="#buscar">Encontrar fuentes</a><a href="#catalogo">Catálogo</a><a href="#como">Cómo funciona</a><a href="#sugerir">Sugerir</a></nav>
-  <a class="btn ghost sm" href="#sugerir">Sugerir fuente</a><a class="btn sm" href="#buscar">Empezar</a>
+  <a class="logo" href="#inicio"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 9 13 4l10 5-10 5z" fill="#2f9a74"/><path d="M3 13.5 13 18.5l10-5" fill="none" stroke="#3aa0d8" stroke-width="2.2"/><path d="M3 18 13 23l10-5" fill="none" stroke="#ff6a2b" stroke-width="2.2"/></svg><span class="marca">SbN al Rescate</span></a>
+  <nav class="links"><a href="#buscar">Encontrar casos</a><a href="#catalogo">Catálogo</a><a href="#como">Cómo funciona</a><a href="#sugerir">Sugerir</a></nav>
+  <a class="btn ghost sm" href="#sugerir">Sugerir un caso</a><a class="btn sm" href="#buscar">Empezar</a>
 </div></header>
 
 <section class="band hero" id="inicio"><div class="wrap">
   <div>
-    <div class="lbl">01 / Plataforma de fuentes ambientales</div>
-    <h1>Los datos ambientales que necesitas, <em>en tres minutos</em></h1>
-    <p class="sub">Responde unas preguntas y te mostramos las fuentes oficiales y abiertas más adecuadas para tu proyecto: clima, agua, suelo, biodiversidad, ciudades y más.</p>
+    <div class="lbl">01 / Soluciones basadas en la naturaleza</div>
+    <h1>La naturaleza ya está <em>rescatando ciudades</em></h1>
+    <p class="sub">Casos reales de soluciones basadas en la naturaleza en ciudades grandes y medianas, con resultados medibles. Busca por el problema de tu ciudad o por el servicio ecosistémico que necesitas.</p>
     <div class="pills" id="heroPills"></div>
-    <div class="row" style="margin:0"><a class="btn acc" href="#buscar">Encontrar mis fuentes</a><a class="btn ghost" href="#catalogo">Ver catálogo</a></div>
-    <div class="free">Gratis · Fuentes revisadas una por una</div>
+    <div class="row" style="margin:0"><a class="btn acc" href="#buscar">Encontrar casos para mi ciudad</a><a class="btn ghost" href="#catalogo">Ver todos los casos</a></div>
+    <div class="free">Cada caso incluye su fuente para que verifiques los datos</div>
   </div>
-  <svg class="art" viewBox="0 0 480 400" role="img" aria-label="Tres capas de información apiladas: satélite, estaciones y mapa">
-    <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a55"/><stop offset="1" stop-color="#ff6a2b"/></linearGradient>
-      <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3bb58a"/><stop offset="1" stop-color="#1f8a68"/></linearGradient>
-      <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16614d"/><stop offset="1" stop-color="#0b4a3a"/></linearGradient>
-      <pattern id="px" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#fff" opacity=".12"/><rect x="9" y="9" width="9" height="9" fill="#fff" opacity=".07"/></pattern></defs>
+  <svg class="art" viewBox="0 0 480 400" role="img" aria-label="Tres capas apiladas: vegetación, agua y ciudad">
+    <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3bb58a"/><stop offset="1" stop-color="#1f8a68"/></linearGradient>
+      <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5bb8e6"/><stop offset="1" stop-color="#2f86c2"/></linearGradient>
+      <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16614d"/><stop offset="1" stop-color="#0b4a3a"/></linearGradient></defs>
     <ellipse cx="200" cy="372" rx="160" ry="16" fill="#0b4a3a" opacity=".12"/>
     <g class="layer l3"><path d="M40 270 200 200l160 70-160 70z" fill="url(#g3)"/><path d="M40 270l160 70 160-70v10l-160 70-160-70z" fill="#083a2d"/>
-      <path d="M90 272c40-18 70 8 110-6s70-24 110-2" fill="none" stroke="#7fd3b0" stroke-width="3" opacity=".8"/><path d="M110 292c30-10 60 6 90 0s60-18 90-4" fill="none" stroke="#7fd3b0" stroke-width="2" opacity=".5"/></g>
-    <g class="layer l2"><path d="M40 190 200 120l160 70-160 70z" fill="url(#g2)"/><path d="M40 190l160 70 160-70v10l-160 70-160-70z" fill="#16704f"/>
-      <g fill="#fff"><circle cx="140" cy="180" r="6"/><circle cx="210" cy="160" r="6"/><circle cx="270" cy="200" r="6"/><circle cx="190" cy="215" r="6"/></g>
-      <g fill="none" stroke="#fff" stroke-width="2" opacity=".55"><circle cx="140" cy="180" r="14"/><circle cx="270" cy="200" r="14"/></g></g>
-    <g class="layer l1"><path d="M40 110 200 40l160 70-160 70z" fill="url(#g1)"/><path d="M40 110 200 40l160 70-160 70z" fill="url(#px)"/><path d="M40 110l160 70 160-70v10l-160 70-160-70z" fill="#c94d18"/></g>
-    <g font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="currentColor"><text x="372" y="112">Satélite</text><text x="372" y="192">Estaciones</text><text x="372" y="272">Mapas</text></g>
+      <g fill="#7fd3b0" opacity=".85"><rect x="120" y="246" width="18" height="30" rx="2"/><rect x="146" y="236" width="18" height="44" rx="2"/><rect x="230" y="250" width="18" height="34" rx="2"/><rect x="256" y="240" width="18" height="48" rx="2"/></g></g>
+    <g class="layer l2"><path d="M40 190 200 120l160 70-160 70z" fill="url(#g2)"/><path d="M40 190l160 70 160-70v10l-160 70-160-70z" fill="#22699c"/>
+      <path d="M80 192c40-18 70 8 110-6s70-24 110-2" fill="none" stroke="#fff" stroke-width="3" opacity=".7"/><path d="M110 210c30-10 60 6 90 0s60-18 90-4" fill="none" stroke="#fff" stroke-width="2" opacity=".45"/></g>
+    <g class="layer l1"><path d="M40 110 200 40l160 70-160 70z" fill="url(#g1)"/><path d="M40 110l160 70 160-70v10l-160 70-160-70z" fill="#16704f"/>
+      <g fill="#0b4a3a"><circle cx="150" cy="100" r="13"/><circle cx="200" cy="80" r="15"/><circle cx="250" cy="105" r="13"/><circle cx="200" cy="125" r="12"/></g>
+      <g fill="#7fd3b0"><circle cx="146" cy="96" r="6"/><circle cx="196" cy="75" r="7"/><circle cx="246" cy="101" r="6"/></g></g>
+    <g font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="currentColor"><text x="372" y="112">Vegetación</text><text x="372" y="192">Agua</text><text x="372" y="272">Ciudad</text></g>
   </svg>
 </div></section>
 
@@ -152,126 +140,62 @@ footer h4{margin:0 0 8px;font-size:15px}footer ul{list-style:none;margin:0;paddi
 </div></section>
 
 <section class="band" id="buscar"><div class="wrap">
-  <div class="sh"><div><div class="lbl">03 / Encuentra tu fuente</div><h2>Cinco preguntas, una lista a tu medida</h2></div><p>Cada respuesta filtra el catálogo y ordena las fuentes según lo bien que encajan con tu proyecto.</p></div>
+  <div class="sh"><div><div class="lbl">03 / Encuentra casos</div><h2>Cuatro preguntas, casos a la medida de tu ciudad</h2></div><p>Elige el problema que quieres resolver y te mostramos ciudades que ya lo lograron con la naturaleza.</p></div>
   <div class="wiz"><div class="card" id="wizard"></div><aside class="card key"><h3 style="font-size:20px">Tus respuestas</h3><ol id="keylist"></ol></aside></div>
   <div id="results" style="margin-top:28px"></div>
 </div></section>
 
 <section class="band alt" id="catalogo"><div class="wrap">
-  <div class="sh"><div><div class="lbl">04 / Catálogo</div><h2>Todas las fuentes</h2></div><p id="ccount"></p></div>
+  <div class="sh"><div><div class="lbl">04 / Catálogo</div><h2>Todos los casos</h2></div><p id="ccount"></p></div>
   <div class="scroll" id="chips"></div>
-  <div class="filters"><input type="search" id="qtext" placeholder="Buscar por nombre, institución o palabra clave" aria-label="Buscar"><select id="famb" aria-label="Ámbito"></select><select id="ftipo" aria-label="Tipo de información"></select></div>
-  <div class="grid" id="clist"><p class="note">Cargando fuentes…</p></div>
+  <div class="filters"><input type="search" id="qtext" placeholder="Buscar por ciudad, país o palabra clave" aria-label="Buscar"><select id="fserv" aria-label="Servicio ecosistémico"></select><select id="ftipo" aria-label="Tipo de solución"></select><select id="ftam" aria-label="Tamaño de ciudad"></select><select id="freg" aria-label="Región"></select></div>
+  <div class="grid" id="clist"><p class="note">Cargando casos…</p></div>
 </div></section>
 
 <section class="band" id="como"><div class="wrap">
-  <div class="sh"><div><div class="lbl">05 / Cómo funciona</div><h2>Menos tiempo buscando, más tiempo analizando</h2></div></div>
+  <div class="sh"><div><div class="lbl">05 / Cómo funciona</div><h2>Evidencia para decidir con la naturaleza</h2></div></div>
   <div class="how">
-    <div><b>1</b><h3>Fuentes revisadas</h3><p>Cada fuente se revisa a mano: institución, cobertura, formato y condiciones de acceso.</p></div>
-    <div><b>2</b><h3>Filtra a tu manera</h3><p>Por tema, ámbito geográfico, tipo de dato y nivel técnico, desde un visor web hasta SIG.</p></div>
-    <div><b>3</b><h3>Respuestas guiadas</h3><p>Si no sabes por dónde empezar, el cuestionario te lleva a las fuentes que encajan.</p></div>
-    <div><b>4</b><h3>Comparte tu lista</h3><p>Copia tus resultados con enlaces y descripciones para tu equipo o tu informe.</p></div>
+    <div><b>1</b><h3>Casos documentados</h3><p>Cada caso tiene un resultado medible y un enlace a su fuente original.</p></div>
+    <div><b>2</b><h3>Servicios ecosistémicos</h3><p>Clasificados por lo que la naturaleza aporta: regulación hídrica, clima, hábitat, alimentos y más.</p></div>
+    <div><b>3</b><h3>Problemas urbanos</h3><p>Busca por lo que tu ciudad necesita resolver: inundaciones, calor, escasez de agua…</p></div>
+    <div><b>4</b><h3>Comparte tu lista</h3><p>Copia los casos con sus resultados y fuentes para tu informe o propuesta.</p></div>
   </div>
 </div></section>
 
 <section class="band cta" id="sugerir"><div class="wrap">
-  <div><div class="lbl" style="color:#ffb18e">06 / Comunidad</div><h2>¿Conoces una fuente que debería estar aquí?</h2><p>Sugiérela. La revisamos y, si cumple los criterios, la añadimos al catálogo.</p></div>
-  <div class="form"><p style="margin:0">Cuéntanos el nombre de la fuente, su enlace y para qué sirve. Toma menos de un minuto.</p>
-    <div class="row" style="margin:0"><a class="btn acc" id="sugBtn" href="#sugerir" target="_blank" rel="noopener">Sugerir una fuente</a><span id="s_msg" style="font-size:14px"></span></div></div>
+  <div><div class="lbl" style="color:#ffb18e">06 / Comunidad</div><h2>¿Conoces un caso de éxito que debería estar aquí?</h2></div>
+  <div><p style="margin-top:0">Cuéntanos la ciudad, qué se hizo y dónde se publicaron los resultados. Lo revisamos y, si está documentado, lo sumamos al catálogo.</p>
+    <div class="row"><a class="btn acc" id="sugBtn" href="#sugerir" target="_blank" rel="noopener">Sugerir un caso</a><span id="s_msg" style="font-size:14px"></span></div></div>
 </div></section>
 
 <footer class="band" style="padding-block:40px"><div class="wrap">
-  <div><a class="logo" href="#inicio">Clave Ambiental</a><p class="note" style="margin:8px 0 0;max-width:40ch">Fuentes de información ambiental abiertas y oficiales, organizadas para que encuentres la adecuada. Proyecto piloto hecho en Perú.</p></div>
-  <div><h4>Plataforma</h4><ul><li><a href="#buscar">Encontrar fuentes</a></li><li><a href="#catalogo">Catálogo</a></li><li><a href="#como">Cómo funciona</a></li></ul></div>
-  <div><h4>Comunidad</h4><ul><li><a href="#sugerir">Sugerir una fuente</a></li></ul><p class="note" style="margin-top:14px">Los enlaces llevan a sitios de terceros; consulta sus condiciones de uso.</p></div>
+  <div><a class="logo marca" href="#inicio">SbN al Rescate</a><p class="note" style="margin:8px 0 0;max-width:42ch">Casos de soluciones basadas en la naturaleza que funcionan en ciudades. Proyecto hecho en Perú.</p></div>
+  <div><h4>Plataforma</h4><ul><li><a href="#buscar">Encontrar casos</a></li><li><a href="#catalogo">Catálogo</a></li><li><a href="#como">Cómo funciona</a></li></ul></div>
+  <div><h4>Comunidad</h4><ul><li><a href="#sugerir">Sugerir un caso</a></li></ul><p class="note" style="margin-top:14px">Los datos provienen de las fuentes enlazadas en cada caso.</p></div>
 </div></footer>
 
 <script>
 {
-const TEMAS={agua:'Agua',clima:'Clima',aire:'Calidad del aire',suelo:'Suelo y territorio',biodiversidad:'Biodiversidad y bosques',residuos:'Residuos y economía circular',energia:'Energía',urbano:'Ciudades',riesgos:'Riesgos y desastres'};
-const AMB={peru:'Perú',latam:'Latinoamérica',global:'Global'};
-const TIPO={satelital:'Imágenes satelitales',monitoreo:'Estaciones y monitoreo',estadisticas:'Estadísticas',cartografia:'Mapas y capas SIG',normativa:'Normativa e informes'};
-const NIVEL={1:'Básico',2:'Intermedio',3:'Avanzado'};
-const ACC={libre:'Acceso libre',registro:'Registro gratuito',pago:'De pago'};
-const STEPS=[
- {k:'tema',l:'Tema',q:'¿Sobre qué tema necesitas información?',o:Object.entries(TEMAS)},
- {k:'ambito',l:'Ámbito',q:'¿Qué área geográfica cubre tu proyecto?',o:[['peru','Perú'],['latam','Latinoamérica'],['global','Varios países o escala global']]},
- {k:'tipo',l:'Tipo de dato',q:'¿Qué tipo de información te sirve más?',o:[...Object.entries(TIPO),['any','No estoy seguro/a']]},
- {k:'nivel',l:'Manejo',q:'¿Cómo prefieres trabajar con los datos?',o:[['1','Consultar un visor web o leer reportes'],['2','Descargar tablas para Excel'],['3','Procesar en SIG o con programación']]},
- {k:'acceso',l:'Acceso',q:'¿Qué condiciones de acceso aceptas?',o:[['libre','Solo acceso abierto, sin registro'],['registro','Puedo crear una cuenta gratuita'],['pago','Cualquiera, incluso de pago']]}];
+/* ===== CONFIGURACIÓN: edita solo estas líneas ===== */
+const CONFIG={
+  marca:'SbN al Rescate', /* nombre que aparece en la web */
+  hojaCSV:'',             /* enlace CSV de tu Google Sheet publicada (Archivo > Compartir > Publicar en la web > CSV) */
+  formulario:'',          /* enlace a tu Google Form de sugerencias */
+  correo:''               /* correo de contacto (opcional) */
+};
+/* =================================================== */
+
+const PROB={inundaciones:'Inundaciones',calor:'Calor urbano',escasez:'Escasez de agua',contaminacion_agua:'Contaminación del agua',aire:'Contaminación del aire',biodiversidad:'Pérdida de biodiversidad',erosion:'Deslizamientos y erosión',alimentos:'Inseguridad alimentaria',espacio:'Falta de espacio público',emisiones:'Emisiones de carbono'};
+const SERV={regulacion_hidrica:'Regulación hídrica',regulacion_climatica:'Regulación climática',purificacion_agua:'Purificación del agua',purificacion_aire:'Purificación del aire',carbono:'Captura de carbono',control_erosion:'Control de erosión',habitat:'Hábitat y biodiversidad',alimentos:'Provisión de alimentos',agua:'Provisión de agua',recreacion:'Recreación y bienestar'};
+const SCAT={regulacion_hidrica:'regulación',regulacion_climatica:'regulación',purificacion_agua:'regulación',purificacion_aire:'regulación',carbono:'regulación',control_erosion:'regulación',habitat:'soporte',alimentos:'aprovisionamiento',agua:'aprovisionamiento',recreacion:'cultural'};
+const TIPO={parques:'Parques y bosques urbanos',corredores:'Corredores verdes',rios:'Restauración de ríos',humedales:'Humedales urbanos',inundables:'Parques inundables',drenaje:'Drenaje sostenible y techos verdes',agricultura:'Agricultura urbana',cuencas:'Protección de cuencas',reforestacion:'Reforestación'};
+const REG={latam:'Latinoamérica',europa:'Europa',asia:'Asia',norteamerica:'Norteamérica',africa:'África',oceania:'Oceanía'};
+const TAM={grande:'Grande (más de 1 millón)',mediana:'Mediana (100 mil a 1 millón)'};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https:\/\//i.test(String(u||''))?esc(u):'#';
 let F=[],ans={},cur=0,chip='';
-
-/* cuestionario */
-function renderWizard(){
-  const s=STEPS[cur],done=!!ans.acceso;
-  $('wizard').innerHTML=`<div class="bar"><i style="width:${((done?STEPS.length:cur)/STEPS.length)*100}%"></i></div><div class="note">Pregunta ${cur+1} de ${STEPS.length}</div><h3 class="q">${s.q}</h3>
-   <div class="opts">${s.o.map(([v,l])=>`<button class="opt" data-v="${v}" aria-pressed="${ans[s.k]===v}">${l}</button>`).join('')}</div>
-   <div class="row">${cur>0?'<button class="btn ghost sm" id="wback">← Anterior</button>':''}${Object.keys(ans).length?'<button class="btn ghost sm" id="wreset">Empezar de nuevo</button>':''}</div>`;
-  $('wizard').querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{ans[s.k]=b.dataset.v;for(let i=cur+1;i<STEPS.length;i++)delete ans[STEPS[i].k];if(cur<STEPS.length-1)cur++;renderFinder();if(ans.acceso)$('results').scrollIntoView({block:'start'})}));
-  $('wback')?.addEventListener('click',()=>{cur--;renderFinder()});
-  $('wreset')?.addEventListener('click',()=>{ans={};cur=0;renderFinder()});
-}
-const lab=s=>(s.o.find(o=>o[0]===ans[s.k])||[,'—'])[1];
-function renderKey(){$('keylist').innerHTML=STEPS.map(s=>`<li><span>${s.l}</span><span>${esc(lab(s))}</span></li>`).join('')+(ans.acceso?`<li><span>Resultado</span><span>${rank(ans).length} fuentes</span></li>`:'')}
-function rank(a){
-  const AM={peru:{peru:3,latam:2,global:1},latam:{latam:3,global:2,peru:1},global:{global:3}}[a.ambito],ORD={libre:0,registro:1,pago:2};
-  return F.filter(f=>(f.temas||[]).includes(a.tema)).map(f=>{
-    const am=AM[f.ambito]||0;if(!am||(ORD[f.acceso]??0)>ORD[a.acceso])return null;
-    let s=am;const why=[],warn=[];if(am===3)why.push(AMB[f.ambito]);
-    if(a.tipo!=='any'&&(f.tipos||[]).includes(a.tipo)){s+=3;why.push(TIPO[a.tipo])}
-    const n=+f.nivel||1;if(n<=+a.nivel)s+=2;else{s-=2;warn.push('Requiere nivel '+NIVEL[n].toLowerCase())}
-    return{f,s,why,warn}}).filter(Boolean).sort((x,y)=>y.s-x.s||String(x.f.nombre).localeCompare(y.f.nombre));
-}
-function card(f,top=''){
-  return `<article class="src"><div class="badges">${top}<span class="b ok">✓ Revisada</span><span class="b">${esc(AMB[f.ambito]||f.ambito)}</span>${(f.tipos||[]).slice(0,2).map(t=>`<span class="b line">${esc(TIPO[t]||t)}</span>`).join('')}</div>
-   <h3>${esc(f.nombre)}</h3><div class="inst">${esc(f.institucion)}</div><p>${esc(f.descripcion)}</p>
-   <div class="foot"><span>${esc(ACC[f.acceso]||f.acceso)} · Nivel ${esc((NIVEL[f.nivel]||'').toLowerCase())}${f.formato?' · '+esc(f.formato):''}</span><a href="${safeUrl(f.url)}" target="_blank" rel="noopener">Abrir fuente →</a></div></article>`;
-}
-function renderResults(){
-  if(!ans.acceso){$('results').innerHTML='';return}
-  const r=rank(ans);
-  $('results').innerHTML=`<div class="row" style="margin:0 0 16px"><h3 style="font-size:clamp(24px,3vw,32px);flex:1">${r.length?r.length+' fuentes para ti':'Ninguna fuente coincide todavía'}</h3>${r.length?'<button class="btn ghost sm" id="bcopy">Copiar lista</button>':''}</div>
-   ${r.length?'':'<p class="note">Prueba con un ámbito más amplio o acepta fuentes con registro gratuito.</p>'}
-   <div class="grid">${r.map(x=>card(x.f,`<span class="b fit">${x.s>=7?'Muy adecuada':x.s>=4?'Adecuada':'Complementaria'}</span>`).replace('</p>',`</p>${x.warn.length?`<div class="badges">${x.warn.map(w=>`<span class="b w">${esc(w)}</span>`).join('')}</div>`:''}`)).join('')}</div>`;
-  $('bcopy')?.addEventListener('click',async e=>{const t='Fuentes recomendadas ('+STEPS.map(lab).join(' · ')+')\n\n'+r.map((x,i)=>`${i+1}. ${x.f.nombre} (${x.f.institucion||''})\n   ${x.f.url}\n   ${x.f.descripcion||''}`).join('\n\n');
-    try{await navigator.clipboard.writeText(t);e.target.textContent='Lista copiada ✓'}catch{e.target.textContent='No se pudo copiar'}});
-}
-function renderFinder(){renderWizard();renderKey();renderResults()}
-
-/* hero, cifras, catálogo */
-$('heroPills').innerHTML=Object.entries(TEMAS).map(([k,v])=>`<button class="pill" data-t="${k}">${v}</button>`).join('');
-$('heroPills').addEventListener('click',e=>{const t=e.target.closest('[data-t]');if(!t)return;ans={tema:t.dataset.t};cur=1;renderFinder();$('buscar').scrollIntoView()});
-function renderStats(){
-  const inst=new Set(F.map(f=>f.institucion).filter(Boolean)).size,tem=new Set(F.flatMap(f=>f.temas||[])).size,pe=F.filter(f=>f.ambito==='peru').length;
-  $('stats').innerHTML=[[F.length,'fuentes revisadas'],[tem,'temas ambientales'],[pe,'fuentes oficiales de Perú'],['100%','gratis para ti']].map(([n,l])=>`<div class="stat"><b>${esc(n)}</b><span>${l}</span></div>`).join('');
-}
-$('chips').innerHTML=[['','Todos'],...Object.entries(TEMAS)].map(([k,v])=>`<button class="pill" data-c="${k}" aria-pressed="${k===''}">${v}</button>`).join('');
-$('chips').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;chip=b.dataset.c;$('chips').querySelectorAll('.pill').forEach(p=>p.setAttribute('aria-pressed',p===b));renderCatalog()});
-const opt=(o,all)=>`<option value="">${all}</option>`+Object.entries(o).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
-$('famb').innerHTML=opt(AMB,'Todo ámbito');$('ftipo').innerHTML=opt(TIPO,'Todo tipo de dato');
-['qtext','famb','ftipo'].forEach(i=>$(i).addEventListener('input',renderCatalog));
-function renderCatalog(){
-  const q=$('qtext').value.trim().toLowerCase(),a=$('famb').value,ti=$('ftipo').value;
-  const r=F.filter(f=>(!chip||(f.temas||[]).includes(chip))&&(!a||f.ambito===a)&&(!ti||(f.tipos||[]).includes(ti))&&(!q||[f.nombre,f.institucion,f.descripcion,f.formato].join(' ').toLowerCase().includes(q))).sort((x,y)=>String(x.nombre).localeCompare(y.nombre));
-  $('ccount').textContent=`Mostrando ${r.length} de ${F.length} fuentes.`;
-  $('clist').innerHTML=r.map(f=>card(f)).join('')||'<p class="note">Sin resultados con estos filtros.</p>';
-}
-function renderAll(){renderStats();renderFinder();renderCatalog()}
-
-/* ===== CONFIGURACIÓN: edita solo estas líneas ===== */
-const CONFIG={
-  hojaCSV:'',      /* enlace CSV de tu Google Sheet publicada (Archivo > Compartir > Publicar en la web > CSV) */
-  formulario:'',   /* enlace a tu Google Form de sugerencias */
-  correo:''        /* correo de contacto (opcional) */
-};
-/* =================================================== */
-
-/* sugerencias */
-if(CONFIG.formulario&&/^https:\/\//.test(CONFIG.formulario))$('sugBtn').href=CONFIG.formulario;
-else{$('sugBtn').removeAttribute('target');$('sugBtn').addEventListener('click',e=>{e.preventDefault();$('s_msg').textContent=CONFIG.correo?'Escríbenos a '+CONFIG.correo:'Muy pronto podrás enviar sugerencias.'})}
+document.querySelectorAll('.marca').forEach(e=>e.textContent=CONFIG.marca);
 
 /* lectura del catálogo (CSV) */
 function parseCSV(t){const rows=[];let row=[],f='',q=false;t=t.replace(/^﻿/,'');
@@ -279,20 +203,97 @@ function parseCSV(t){const rows=[];let row=[],f='',q=false;t=t.replace(/^﻿/,''
     if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}
     else if(c=='"')q=true;else if(c==','){row.push(f);f=''}else if(c=='\n'||c=='\r'){if(c=='\r'&&t[i+1]=='\n')i++;row.push(f);rows.push(row);row=[];f=''}else f+=c}
   if(f!==''||row.length){row.push(f);rows.push(row)}return rows.filter(r=>r.some(x=>x.trim()!==''))}
-const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').trim();
-function toKey(v,dict){const n=norm(v);if(!n)return'';for(const[k,l]of Object.entries(dict)){if(n===k||n===norm(l)||norm(l).startsWith(n)||n.startsWith(k))return k}return''}
-const ALIAS={peru:'peru',latinoamerica:'latam','america latina':'latam',regional:'latam',mundial:'global',basico:'1',intermedio:'2',avanzado:'3',gratis:'libre',abierto:'libre',gratuito:'registro'};
-const one=(v,dict)=>ALIAS[norm(v)]&&dict[ALIAS[norm(v)]]?ALIAS[norm(v)]:toKey(v,dict);
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/_/g,' ').trim();
+const ALIAS={'america latina':'latam','latinoamerica':'latam','sudamerica':'latam','america del sur':'latam','centroamerica':'latam','caribe':'latam','america del norte':'norteamerica','norteamerica':'norteamerica','estados unidos':'norteamerica'};
+function one(v,dict){const n=norm(v);if(!n)return'';
+  if(ALIAS[n]&&dict[ALIAS[n]])return ALIAS[n];
+  for(const[k,l]of Object.entries(dict))if(n===norm(k)||n===norm(l))return k;
+  for(const[k,l]of Object.entries(dict))if(norm(l).startsWith(n))return k;
+  return''}
 const list=(v,dict)=>[...new Set(String(v||'').split(/[,;|]/).map(x=>one(x,dict)).filter(Boolean))];
-function rowsToSources(rows){const h=rows[0].map(norm);const ix=k=>h.indexOf(k);
-  return rows.slice(1).map((r,i)=>{const g=k=>(r[ix(k)]??'').trim();return{id:'f'+i,nombre:g('nombre'),institucion:g('institucion'),url:g('url'),descripcion:g('descripcion'),
-    temas:list(g('temas'),TEMAS),tipos:list(g('tipos'),TIPO),ambito:one(g('ambito'),AMB)||'global',formato:g('formato'),nivel:one(g('nivel'),NIVEL)||'1',acceso:one(g('acceso'),ACC)||'libre'}})
-   .filter(f=>f.nombre&&/^https:\/\//i.test(f.url))}
-async function load(url){const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw 0;const s=rowsToSources(parseCSV(await r.text()));if(!s.length)throw 0;return s}
+function rowsToCases(rows){const h=rows[0].map(norm);const ix=k=>h.indexOf(k);
+  return rows.slice(1).map((r,i)=>{const g=k=>(r[ix(k)]??'').trim();return{id:'c'+i,caso:g('caso'),ciudad:g('ciudad'),pais:g('pais'),region:one(g('region'),REG),tamano:one(g('tamano'),TAM),
+    tipo:one(g('tipo'),TIPO),tipoTxt:g('tipo'),problemas:list(g('problemas'),PROB),servicios:list(g('servicios'),SERV),inicio:g('inicio'),descripcion:g('descripcion'),resultado:g('resultado'),fuente:g('fuente'),url:g('url')}})
+   .filter(c=>c.caso&&c.ciudad&&c.problemas.length)}
+async function load(url){const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw 0;const s=rowsToCases(parseCSV(await r.text()));if(!s.length)throw 0;return s}
+
+/* preguntas */
+const cnt=(k,v)=>F.filter(c=>k==='problemas'||k==='servicios'?c[k].includes(v):c[k]===v).length;
+const STEPS=[
+ {k:'problema',f:'problemas',l:'Problema',q:'¿Qué problema urbano quieres resolver?',o:()=>Object.entries(PROB)},
+ {k:'servicio',f:'servicios',l:'Servicio',q:'¿Qué servicio ecosistémico te interesa potenciar?',o:()=>[...Object.entries(SERV).map(([k,v])=>[k,v+' · '+SCAT[k]]),['any','Cualquiera']]},
+ {k:'tamano',f:'tamano',l:'Ciudad',q:'¿Qué tamaño tiene tu ciudad?',o:()=>[...Object.entries(TAM),['any','Cualquiera']]},
+ {k:'region',f:'region',l:'Región',q:'¿De qué región prefieres ver casos?',o:()=>[...Object.entries(REG),['any','Cualquiera']]}];
+function pool(upto){return F.filter(c=>STEPS.slice(0,upto).every(s=>{const v=ans[s.k];if(!v||v==='any'||s.k!=='problema')return true;return c.problemas.includes(v)}))}
+function renderWizard(){
+  const s=STEPS[cur],done=!!ans.region,P=pool(cur);
+  $('wizard').innerHTML=`<div class="bar"><i style="width:${((done?STEPS.length:cur)/STEPS.length)*100}%"></i></div><div class="note">Pregunta ${cur+1} de ${STEPS.length}</div><h3 class="q">${s.q}</h3>
+   <div class="opts">${s.o().map(([v,l])=>{const n=v==='any'?P.length:P.filter(c=>s.f==='problemas'||s.f==='servicios'?c[s.f].includes(v):c[s.f]===v).length;
+     return `<button class="opt" data-v="${v}" aria-pressed="${ans[s.k]===v}" ${n||s.k!=='problema'?'':'disabled'}><span>${esc(l)}</span><small>${n} caso${n===1?'':'s'}</small></button>`}).join('')}</div>
+   <div class="row">${cur>0?'<button class="btn ghost sm" id="wback">← Anterior</button>':''}${Object.keys(ans).length?'<button class="btn ghost sm" id="wreset">Empezar de nuevo</button>':''}</div>`;
+  $('wizard').querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{ans[s.k]=b.dataset.v;for(let i=cur+1;i<STEPS.length;i++)delete ans[STEPS[i].k];if(cur<STEPS.length-1)cur++;renderFinder();if(ans.region)$('results').scrollIntoView({block:'start'})}));
+  $('wback')?.addEventListener('click',()=>{cur--;renderFinder()});
+  $('wreset')?.addEventListener('click',()=>{ans={};cur=0;renderFinder()});
+}
+const lab=s=>{const v=ans[s.k];if(!v)return'—';const o=s.o().find(x=>x[0]===v);return o?o[1].split(' · ')[0]:'—'};
+function renderKey(){$('keylist').innerHTML=STEPS.map(s=>`<li><span>${s.l}</span><span>${esc(lab(s))}</span></li>`).join('')+(ans.region?`<li><span>Resultado</span><span>${rank(ans).length} casos</span></li>`:'')}
+function rank(a){
+  const crit=[['servicio',3,c=>c.servicios.includes(a.servicio),()=>SERV[a.servicio]],['tamano',2,c=>c.tamano===a.tamano,()=>'Ciudad '+(a.tamano==='grande'?'grande':'mediana')],['region',2,c=>c.region===a.region,()=>REG[a.region]]].filter(x=>a[x[0]]&&a[x[0]]!=='any');
+  const max=crit.reduce((t,x)=>t+x[1],0);
+  return F.filter(c=>c.problemas.includes(a.problema)).map(c=>{let s=0;const why=[];crit.forEach(([,p,t,w])=>{if(t(c)){s+=p;why.push(w())}});return{c,s,r:max?s/max:1,why}}).sort((x,y)=>y.s-x.s||String(x.c.ciudad).localeCompare(y.c.ciudad));
+}
+function card(c,top=''){
+  return `<article class="src"><div class="badges">${top}<span class="b">${esc(REG[c.region]||'')}</span><span class="b line">Ciudad ${c.tamano==='mediana'?'mediana':'grande'}</span></div>
+   <h3>${esc(c.caso)}</h3><div class="inst">${esc(c.ciudad)}, ${esc(c.pais)}${c.inicio?' · desde '+esc(c.inicio):''}</div>
+   <p>${esc(c.descripcion)}</p>
+   ${c.resultado?`<div class="resbox"><b>Resultado</b>${esc(c.resultado)}</div>`:''}
+   <div class="tags"><span class="t">Mitiga:</span>${c.problemas.map(p=>`<span class="b p">${esc(PROB[p])}</span>`).join('')}</div>
+   <div class="tags"><span class="t">Servicios:</span>${c.servicios.map(p=>`<span class="b s">${esc(SERV[p])}</span>`).join('')}</div>
+   <div class="foot"><span>${esc(TIPO[c.tipo]||c.tipoTxt)}</span><a href="${safeUrl(c.url)}" target="_blank" rel="noopener">Ver fuente${c.fuente?' · '+esc(c.fuente):''} →</a></div></article>`;
+}
+function renderResults(){
+  if(!ans.region){$('results').innerHTML='';return}
+  const r=rank(ans);
+  $('results').innerHTML=`<div class="row" style="margin:0 0 16px"><h3 style="font-size:clamp(24px,3vw,32px);flex:1">${r.length?r.length+' casos para inspirarte':'Aún no hay casos para este problema'}</h3>${r.length?'<button class="btn ghost sm" id="bcopy">Copiar lista</button>':''}</div>
+   <div class="grid">${r.map(x=>card(x.c,`<span class="b fit">${x.r>=.85?'Muy afín':x.r>=.5?'Afín':'Referencia'}</span>`)).join('')}</div>`;
+  $('bcopy')?.addEventListener('click',async e=>{const t='Casos de SbN ('+STEPS.map(lab).join(' · ')+')\n\n'+r.map((x,i)=>`${i+1}. ${x.c.caso} (${x.c.ciudad}, ${x.c.pais})\n   Resultado: ${x.c.resultado}\n   Fuente: ${x.c.url}`).join('\n\n');
+    try{await navigator.clipboard.writeText(t);e.target.textContent='Lista copiada ✓'}catch{e.target.textContent='No se pudo copiar'}});
+}
+function renderFinder(){renderWizard();renderKey();renderResults()}
+
+/* hero, cifras, catálogo */
+function renderHero(){
+  $('heroPills').innerHTML=Object.entries(PROB).filter(([k])=>cnt('problemas',k)).map(([k,v])=>`<button class="pill" data-t="${k}">${v}</button>`).join('');
+}
+$('heroPills').addEventListener('click',e=>{const t=e.target.closest('[data-t]');if(!t)return;ans={problema:t.dataset.t};cur=1;renderFinder();$('buscar').scrollIntoView()});
+function renderStats(){
+  const ciu=new Set(F.map(c=>c.ciudad)).size,pai=new Set(F.map(c=>c.pais)).size,la=F.filter(c=>c.region==='latam').length;
+  $('stats').innerHTML=[[F.length,'casos documentados'],[ciu,'ciudades'],[pai,'países'],[la,'casos en Latinoamérica']].map(([n,l])=>`<div class="stat"><b>${esc(n)}</b><span>${l}</span></div>`).join('');
+}
+function renderChips(){
+  $('chips').innerHTML=[['','Todos'],...Object.entries(PROB).filter(([k])=>cnt('problemas',k))].map(([k,v])=>`<button class="pill" data-c="${k}" aria-pressed="${k===chip}">${v}</button>`).join('');
+}
+$('chips').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;chip=b.dataset.c;renderChips();renderCatalog()});
+const opt=(o,all)=>`<option value="">${all}</option>`+Object.entries(o).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
+$('fserv').innerHTML=opt(SERV,'Todo servicio');$('ftipo').innerHTML=opt(TIPO,'Todo tipo de SbN');$('ftam').innerHTML=opt({grande:'Ciudad grande',mediana:'Ciudad mediana'},'Todo tamaño');$('freg').innerHTML=opt(REG,'Toda región');
+['qtext','fserv','ftipo','ftam','freg'].forEach(i=>$(i).addEventListener('input',renderCatalog));
+function renderCatalog(){
+  const q=norm($('qtext').value),sv=$('fserv').value,ti=$('ftipo').value,tm=$('ftam').value,rg=$('freg').value;
+  const r=F.filter(c=>(!chip||c.problemas.includes(chip))&&(!sv||c.servicios.includes(sv))&&(!ti||c.tipo===ti)&&(!tm||c.tamano===tm)&&(!rg||c.region===rg)&&(!q||norm([c.caso,c.ciudad,c.pais,c.descripcion,c.resultado].join(' ')).includes(q)))
+   .sort((x,y)=>(y.region==='latam')-(x.region==='latam')||String(x.ciudad).localeCompare(y.ciudad));
+  $('ccount').textContent=`Mostrando ${r.length} de ${F.length} casos.`;
+  $('clist').innerHTML=r.map(c=>card(c)).join('')||'<p class="note">Sin casos con estos filtros.</p>';
+}
+function renderAll(){renderHero();renderStats();renderFinder();renderChips();renderCatalog()}
+
+/* sugerencias */
+if(/^https:\/\//.test(CONFIG.formulario))$('sugBtn').href=CONFIG.formulario;
+else{$('sugBtn').removeAttribute('target');$('sugBtn').addEventListener('click',e=>{e.preventDefault();$('s_msg').textContent=CONFIG.correo?'Escríbenos a '+CONFIG.correo:'Muy pronto podrás enviar sugerencias.'})}
+
 renderAll();
 (async()=>{
-  try{F=CONFIG.hojaCSV?await load(CONFIG.hojaCSV):await load('catalogo.csv')}
-  catch{try{F=await load('catalogo.csv')}catch{$('clist').innerHTML='<p class="note">No se pudo cargar el catálogo.</p>'}}
+  try{F=CONFIG.hojaCSV?await load(CONFIG.hojaCSV):await load('casos.csv')}
+  catch{try{F=await load('casos.csv')}catch{$('clist').innerHTML='<p class="note">No se pudo cargar el catálogo.</p>'}}
   renderAll();
 })();
 }
